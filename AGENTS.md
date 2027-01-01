@@ -34,10 +34,10 @@ Keep it up to date as the site diverges from the template.
 - **No custom domain yet**: `CNAME` is empty and the site deploys to the GitHub Pages
   *project* URL (`https://sebastiansells13-bot.github.io/21st-century-care/`), so
   `pathPrefix` in `eleventy.config.cjs` is set to `/21st-century-care/` and the
-  sitemap/robots/feed hostnames are hardcoded to that same project URL rather than
+  sitemap/robots/feed addresses come from `SITE_ORIGIN`/`SITE_URL` there rather than
   using the sitemap plugin's `hostname` option (see the comment above that plugin call
   in `eleventy.config.cjs`). If the client buys a domain: set `CNAME`, switch
-  `pathPrefix` back to `/`, and update those three hardcoded hostnames.
+  `pathPrefix` back to `/`, and update `SITE_ORIGIN` and `SITE_URL`.
 - **Deployment**: pushes to `main` build the site and deploy to GitHub Pages;
   pull requests run the build to catch errors but do not deploy.
 - **Design direction** ("a path forward, rooted in place"): the visual language is
