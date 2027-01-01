@@ -88,7 +88,9 @@ Keep it up to date as the site diverges from the template.
   to the generic "✨" for a service that doesn't match anything.
 - **Crisis resources**: `components/crisis-callout.njk` (911 / 988 Suicide & Crisis
   Lifeline / Crisis Text Line / SAMHSA National Helpline) is included on Services,
-  Contact, and Resources. This is general public-safety information, not claimed as
+  FAQ, Contact, and Resources. The Spanish copy gives the Spanish-language routes (988
+  then press 2, text AYUDA to 988, text HOLA to 741741), so it is not a word-for-word
+  translation: HOME reaches an English-speaking counselor. This is general public-safety information, not claimed as
   21st Century Care's own hotline — don't reword it to imply otherwise, and don't
   remove it without a reason beyond "the flyer didn't mention it" (it's standard
   duty-of-care content for a behavioral-health-adjacent site, independent of what's
@@ -294,7 +296,8 @@ for real information about this business without the client confirming it first:
   footer, Contact and Careers pages skip email when it's empty (Careers says "call
   us" instead), and so does copy that tells people how to reach us: the first "How to
   Get Started" step and Contact's referral line switch to `*NoEmail` dictionary keys
-  ("Call or send a referral form", "and fax it to us"). The FAQ's "How do I get
+  ("Call or send a referral form", "and fax it to us"). The referral PDF has no email
+  on it either, for the same reason (it collects Medicaid IDs and dates of birth). The FAQ's "How do I get
   started?" answer is CMS text, so it was simply edited to drop email. Add email back
   there by hand when a real address exists. Fill in a real address once the client
   has one on a domain they own.

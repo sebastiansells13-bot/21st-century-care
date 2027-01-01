@@ -34,8 +34,8 @@ live URL to real prospective clients.**
   [CREDITS.md](CREDITS.md)
 - Services grouped into four categories (Housing & Basic Needs, Health & Wellness,
   Skills & Independence, Community & Family) — see `AGENTS.md`'s "Service categories"
-- An "In crisis right now?" callout (911 / 988 Lifeline / SAMHSA Helpline) on the
-  Services and Contact pages — see `AGENTS.md`'s "Crisis resources" note before
+- An "In crisis right now?" callout (911 / 988 Lifeline / Crisis Text Line / SAMHSA
+  Helpline) on the Services, FAQ, Resources and Contact pages — see `AGENTS.md`'s "Crisis resources" note before
   editing or removing it
 - An FAQ page, a "How to Get Started" walkthrough, an Accessibility statement, a
   Careers page, a downloadable referral-form PDF, footer social links (hidden until
@@ -45,8 +45,9 @@ live URL to real prospective clients.**
   transcribed from the client's own printed pamphlet, not a placeholder. See
   `AGENTS.md`'s "Resources page" note before editing hotline numbers or figures
 - A full English/Spanish language toggle in the header (see `AGENTS.md`'s
-  "Spanish-language toggle") covering the site's static chrome and hardcoded
-  copy — not CMS-edited content, which stays single-language
+  "Spanish-language toggle") covering the site's static chrome, hardcoded copy,
+  services and FAQ — team bios, testimonials, blog posts and the sample job
+  listings stay in English
 
 ## Local development
 

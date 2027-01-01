@@ -14,7 +14,7 @@ ogImage: /img/hero/contact-hero.jpg
       <h1 data-i18n="contact.heading">Contact</h1>
       <div class="hero__actions">
         <a class="btn btn--primary" href="tel:{{ business.phone }}"><span data-i18n="cta.call">Call</span> {{ business.phone }}</a>
-        <a class="btn btn--outline" href="/files/referral-form.pdf" data-i18n="referral.linkText">CCSS / PSS referral form (PDF)</a>
+        <a class="btn btn--outline" href="/files/referral-form.pdf" data-i18n="referral.button">CCSS / PSS referral form (PDF)</a>
       </div>
     </div>
     <div class="hero__media">
@@ -47,7 +47,7 @@ ogImage: /img/hero/contact-hero.jpg
   {% if business.hours.length %}
   <dt data-i18n="contact.hours">Hours</dt>
   <dd>
-    <p class="sample-tag">Sample hours — confirm before publishing.</p>
+    <p class="sample-tag" lang="en">Sample hours — confirm before publishing.</p>
     <ul class="hours-list">
       {% for slot in business.hours %}
       <li><span>{{ bilingual(slot.days, slot.daysEs) }}</span><span>{{ bilingual(slot.time, slot.timeEs) }}</span></li>

@@ -6,11 +6,11 @@
 // the way translated pages would; it's a visitor-facing convenience toggle,
 // not an SEO strategy.
 //
-// What it does NOT translate, by design: anything edited through the CMS
-// (services list, FAQ answers, team bios, testimonials, blog posts) or the
-// sample Careers listings — those stay in whatever language they were
-// written in, the same as any real i18n setup with a single-language
-// content source. See AGENTS.md's "Spanish-language toggle" note.
+// What it does NOT translate, by design: team bios, testimonials, blog
+// posts and the sample Careers listings. Those stay in English (marked
+// lang="en" in the templates so screen readers pronounce them correctly in
+// Spanish mode). Services and FAQ entries do have Spanish CMS fields. See
+// AGENTS.md's "Spanish-language toggle" note.
 //
 // Markup contract:
 //   data-i18n="key"          → element's text content is replaced
