@@ -11,14 +11,15 @@ Actions build/deploy to GitHub Pages.
 
 ## ⚠️ Before sharing this site as "the real thing"
 
-Several sections (Team, Testimonials, Hours, Insurance & Payment specifics, Careers
-listings, and social media handles) currently hold **fictitious, placeholder
+Several sections (Team, Testimonials, Hours, Insurance & Payment specifics, and Careers
+listings) currently hold **fictitious, placeholder
 content**, added so the finished site could be reviewed end to end before real
 information exists. Each is marked with a visible "sample" note on the page itself,
 and every page carries a `noindex` tag while `metadata.preview` is `true`, so none
-of it appears in search results. The email address is left empty until the client
-has a real one. **See AGENTS.md's "Needs client review" section for the full list before
-publicizing this site or its live URL to real prospective clients.**
+of it appears in search results. The email address and social media handles are
+left empty, and hidden on the site, until the client has real ones. **See AGENTS.md's
+"Needs client review" section for the full list before publicizing this site or its
+live URL to real prospective clients.**
 
 ## What's in here
 
@@ -37,8 +38,9 @@ publicizing this site or its live URL to real prospective clients.**
   Services and Contact pages — see `AGENTS.md`'s "Crisis resources" note before
   editing or removing it
 - An FAQ page, a "How to Get Started" walkthrough, an Accessibility statement, a
-  Careers page, a downloadable referral-form PDF, footer social links, and a
-  homepage testimonials section — see `AGENTS.md`'s architecture notes for each
+  Careers page, a downloadable referral-form PDF, footer social links (hidden until
+  the handles are filled in), and a homepage testimonials section — see
+  `AGENTS.md`'s architecture notes for each
 - A Resources page (`/resources/`), "A Guide to Mental Wellness" — real content
   transcribed from the client's own printed pamphlet, not a placeholder. See
   `AGENTS.md`'s "Resources page" note before editing hotline numbers or figures
