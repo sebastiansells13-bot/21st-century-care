@@ -46,7 +46,7 @@ ogImage: /img/hero/services-hero.jpg
         {% if service.icon %}
           <img src="{{ service.icon }}" alt="" class="service-card__icon" loading="lazy" decoding="async">
         {% else %}
-          <span class="service-card__badge">{{ service.title | serviceIcon }}</span>
+          <span class="service-card__badge" aria-hidden="true">{{ service.title | serviceIcon }}</span>
         {% endif %}
         <h3>{{ bilingual(service.title, service.titleEs) }}</h3>
         {{ bilingual(service.description, service.descriptionEs, tag="p", isSafe=true) }}
